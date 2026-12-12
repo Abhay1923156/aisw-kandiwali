@@ -1,0 +1,12 @@
+{
+  "name": "aisw-kandivali-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AISW Kandivali website with folder-driven photo gallery",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
